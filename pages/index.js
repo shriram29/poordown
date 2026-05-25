@@ -60,6 +60,15 @@ const GAMES = [
     available: true,
   },
   {
+    id: 'snake-and-ladder',
+    name: 'Snake & Ladder',
+    asset: '/assets/controller.svg',
+    description: 'Roll, climb ladders, dodge snakes. First to land exactly on 100 wins. 2–8 players.',
+    color: '#3DBE5A',
+    glow: 'rgba(61,190,90,0.35)',
+    available: true,
+  },
+  {
     id: 'plunder',
     name: 'Pirate Smash',
     asset: '/kenney_pirate-kit/Previews/ship-pirate-medium.png',
